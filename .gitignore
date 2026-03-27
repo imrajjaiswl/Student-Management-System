@@ -1,0 +1,31 @@
+# Build folders
+build/
+dist/
+
+# NetBeans files
+nbproject/private/
+nbproject/build-impl.xml
+
+# Compiled files
+*.class
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.swp
+
+# WAR file
+*.war
+
+# JAR files (optional if not needed)
+*.jar
+
+# IDE files (if using multiple IDEs)
+.vscode/
+.idea/
